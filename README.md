@@ -23,8 +23,16 @@ taxi zone lookup and Census population figures.
 
 Python 3.9+, `numpy`, `pandas`, `xgboost`, `scikit-learn`, `matplotlib`, `python-docx`.
 
-## Data
+## Data sources
 
-`output/panel_2023.parquet` is included so that all downstream experiments run
-without the raw trip-level data. `exp_00_build.py` requires the full 2023 TLC
-trip records (available from NYC Open Data) and writes this panel.
+| Source | Used for | URL |
+|---|---|---|
+| NYC TLC 2023 Yellow Taxi Trip Records | panel construction | https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page |
+| TLC Taxi Zone Lookup Table | zone-to-borough mapping | https://d37ci6vzurychx.cloudfront.net/misc/taxi_zone_lookup.csv |
+| U.S. Census Bureau QuickFacts | borough population | https://www.census.gov/quickfacts/newyorkcitynewyork |
+| UN Sustainable Development Goal 11.2 | project framing | https://sdgs.un.org/goals/goal11 |
+
+`data/taxi_zone_lookup.csv` is included. `output/panel_2023.parquet` is included so that
+all downstream experiments run without the raw trip-level data. Only `exp_00_build.py`
+needs the full 2023 trip records; it downloads monthly Parquet files from the TLC page
+and writes the panel.
