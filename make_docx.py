@@ -6,7 +6,8 @@ from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 from docx.shared import Cm, Pt
-OUT = OUT
+HERE = Path(__file__).resolve().parent
+OUT = HERE / 'output'
 DOCX = HERE.parent / 'CW2_图表与表格.docx'
 MONO = 'Tahoma'
 RULE_TOP = 12

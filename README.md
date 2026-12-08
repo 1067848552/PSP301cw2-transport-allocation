@@ -29,7 +29,7 @@ Python 3.9+, `numpy`, `pandas`, `xgboost`, `scikit-learn`, `matplotlib`, `python
 |---|---|---|
 | NYC TLC 2023 Yellow Taxi Trip Records | panel construction | https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page |
 | TLC Taxi Zone Lookup Table | zone-to-borough mapping | https://d37ci6vzurychx.cloudfront.net/misc/taxi_zone_lookup.csv |
-| U.S. Census Bureau QuickFacts | borough population | https://www.census.gov/quickfacts/newyorkcitynewyork |
+| NYC Dept. of City Planning, Population Projections | borough population | https://www.nyc.gov/site/planning/data-maps/nyc-population/population-facts.page |
 | UN Sustainable Development Goal 11.2 | project framing | https://sdgs.un.org/goals/goal11 |
 
 `data/taxi_zone_lookup.csv` is included. `output/panel_2023.parquet` is included so that

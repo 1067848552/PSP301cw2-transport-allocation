@@ -3,9 +3,10 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyArrowPatch, FancyBboxPatch
-OUT = OUT
+HERE = Path(__file__).resolve().parent
+OUT = HERE / 'output'
 plt.rcParams['font.family'] = 'Tahoma'
-ROWS = [('stage', 'Raw trip records', '2023 · 38.3 M rows', None), ('gate', 'G1  Privacy gate', 'min k ≥ 5  ·  Data publisher', 'escalate granularity'), ('stage', 'Training and explanation layer', 'lag-based demand model', None), ('gate', 'G3  Explanation gate', 'top-3 stable  ·  Model owner', 're-score feature set'), ('stage', 'Allocation estimate', 'predicted share → coverage floor', None), ('gate', 'G2  Fairness gate', 'review > 10%  ·  block > 0.5 pp  ·  MLOps', 'manual review, recompute'), ('stage', 'Allocation executed', 'logged and published', None)]
+ROWS = [('stage', 'Raw trip records', '2023 · 38.3 M rows', None), ('gate', 'G1  Privacy gate', 'min k ≥ 5  ·  Data publisher', 'escalate granularity'), ('stage', 'Training and explanation layer', 'lag-based demand model', None), ('gate', 'G3  Explanation gate', 'top-4 stable  ·  Model owner', 're-score feature set'), ('stage', 'Allocation estimate', 'predicted share → coverage floor', None), ('gate', 'G2  Fairness gate', 'review > 10%  ·  block > 0.5 pp  ·  MLOps', 'manual review, recompute'), ('stage', 'Allocation executed', 'logged and published', None)]
 MAIN_L, MAIN_R = (0.02, 0.6)
 EXIT_L, EXIT_R = (0.66, 0.99)
 H, STEP, Y0 = (0.088, 0.136, 0.972)

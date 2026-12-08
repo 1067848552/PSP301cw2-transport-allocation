@@ -4,7 +4,8 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import pandas as pd
 from matplotlib.ticker import FixedLocator
-OUT = OUT
+HERE = Path(__file__).resolve().parent
+OUT = HERE / 'output'
 plt.rcParams['font.family'] = 'Tahoma'
 b = pd.read_csv(OUT / 'borough_monthly.csv').set_index('month')
 share = b[['Manhattan', 'Queens', 'Brooklyn', 'Bronx', 'Staten Island']].div(b.sum(axis=1), axis=0) * 100

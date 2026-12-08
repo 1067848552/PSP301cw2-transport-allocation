@@ -3,7 +3,8 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import numpy as np
-OUT = OUT
+HERE = Path(__file__).resolve().parent
+OUT = HERE / 'output'
 plt.rcParams['font.family'] = 'Tahoma'
 VAL = {'lag1d': 16.43, 'lag7d': 9.7033, 'dow': 1.2004, 'zone_id': 1.4098, 'hour': 0.8465, 'month': 0.8078, 'service_zone': 0.3966, 'borough': 0.0677}
 total = sum(VAL.values())
